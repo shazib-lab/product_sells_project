@@ -1,0 +1,20 @@
+{% extends "basefile/base.html" %}
+{% block body %}
+
+
+
+<h2>Card</h2>
+{% for i in data %}
+<div class="card">
+  <img src="{{ i.image.url }}" alt="Avatar" style="width:10%">
+  <div class="container">
+    <h4><b>{{i.name}}</b></h4> 
+    <p>{{i.category}}</p> 
+    <p>{{i.location}}</p> 
+    <p>{{i.prize}}</p> 
+  </div>
+</div>
+{% endfor %}
+
+{% endblock body %}
+
